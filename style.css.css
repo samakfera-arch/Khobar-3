@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    direction: rtl;
+    background-color: #f4f4f4;
+}
+
+/* الصورة الرئيسية */
+.hero {
+    background-image: url('khobar.jpg');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.overlay {
+    background-color: rgba(0,0,0,0.5);
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* المحتوى */
+.container {
+    width: 85%;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    color: #1f5f3f;
+}
+
+/* معرض الصور */
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* بطاقة يوم التأسيس */
+.national-card {
+    background-color: #1f5f3f;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* الفوتر */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    margin-top: 40px;
+}
